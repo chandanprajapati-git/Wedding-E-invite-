@@ -5,7 +5,7 @@ import { ArrowDown, ArrowUp, CalendarDays, ChevronDown, Clock3, MapPin, Menu, Mu
 const events = [
   { day:'09', month:'दिसंबर', title:'शुभ लग्न', time:'शुभ मुहूर्तानुसार', venue:'निवास स्थान', color:'saffron', icon:'✳' },
   { day:'10', month:'दिसंबर', title:'हल्दी एवं मेहंदी', time:'समय परिवार से प्राप्त करें', venue:'निवास स्थान', color:'green', icon:'❋' },
-  { day:'11', month:'दिसंबर', title:'शुभ विवाह', time:'रात्रि — शुभ मुहूर्त में', venue:'ग्राम-भालसुन्धा, चास', color:'wine', icon:'❧' },
+  { day:'11', month:'दिसंबर', title:'शुभ विवाह', time:'रात्रि — शुभ मुहूर्त में', venue:'ग्राम-पिण्ड्राजोरा, चास', color:'wine', icon:'❧' },
   { day:'12', month:'दिसंबर', title:'प्रीतिभोज', time:'सायं 6 बजे से', venue:'ग्राम-भालसुन्धा, निवास स्थान', color:'gold', icon:'❀' },
 ];
 function Ornate({className=''}) { return <svg className={`ornate ${className}`} viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M40 3C46 20 60 26 77 29 61 36 54 45 51 62 45 50 36 50 29 77 25 58 16 49 3 43 21 38 30 25 40 3Z" stroke="currentColor"/><path d="M40 14C45 28 54 34 67 37 54 42 47 50 42 66 38 53 30 45 15 42 28 37 35 28 40 14Z" stroke="currentColor"/><circle cx="40" cy="40" r="5" fill="currentColor"/></svg> }
